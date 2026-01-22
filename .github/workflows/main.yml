@@ -138,7 +138,7 @@ jobs:
       - name: Establish Tailscale Connection
         run: |
           # Bring up Tailscale with the provided auth key and set a unique hostname
-          & "$env:ProgramFiles\Tailscale\tailscale.exe" up --authkey=tskey-auth-kvMcBdEFGW11CNTRL-WLF5v2N9R83rKtS8sXBd83M5948VvbXd --hostname=gh-runner-$env:GITHUB_RUN_ID
+          & "$env:ProgramFiles\Tailscale\tailscale.exe" up --authkey=tskey-auth-kTZwTAmn9421CNTRL-TUdavvU7vM4iVGEQVsFxM47ikBkxaj4GW --hostname=gh-runner-$env:GITHUB_RUN_ID
           
           # Wait for Tailscale to assign an IP
           $tsIP = $null
